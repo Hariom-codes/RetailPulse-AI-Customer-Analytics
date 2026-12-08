@@ -4,6 +4,10 @@ RetailPulse is an end-to-end retail analytics project designed to transform reta
 
 The project explores customer purchasing behaviour, customer segmentation, sales performance, product demand, churn patterns, and inventory replenishment.
 
+
+LIVE STREAMLIT APP : https://retailpulse-ai-customer-analytics-d9vhszdpax4os4oldzyimt.streamlit.app/
+
+
 ## Project Objectives
 
 - Analyze retail sales and profitability.
